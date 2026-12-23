@@ -1,0 +1,20 @@
+<!-- @dsCard height=320 -->
+<!doctype html><html><head><style>
+body{margin:0;background:var(--surface)}
+.c{position:relative;width:960px;height:320px;overflow:hidden;background:var(--surface);font-family:var(--font-sans)}
+h1{position:absolute;left:32px;bottom:62px;margin:0;width:440px;font-size:80px;line-height:.95;font-weight:800;letter-spacing:-.03em;color:var(--ink)}
+p{position:absolute;left:34px;bottom:28px;margin:0;font-size:14px;color:var(--ink-muted)}
+svg{position:absolute;left:0;top:0}
+.r{fill:var(--route)}.s{fill:var(--service)}.b{fill:var(--sight)}.y{fill:var(--caution)}
+.k{rx:var(--radius-lg)}.d{fill:var(--surface);rx:4px}
+</style></head><body><div class="c">
+<!-- blocks: route 288x320 slab, service 176x152, sight 176x152, caution 88 diamond
+arrangement: tall green slab with stacked satellites, bleeding off the right edge
+pattern: lane dashes, because the README calls the itinerary one road running down the page
+scales: space-4 gaps, radius-lg corners, space-8 dash pitch -->
+<svg width="960" height="320" aria-hidden="true">
+<rect class="s k" x="488" y="0" width="176" height="152"/><rect class="b k" x="488" y="168" width="176" height="152"/>
+<rect class="r" x="680" y="0" width="280" height="320"/>
+<g class="d"><rect class="d" x="812" y="-16" width="16" height="48"/><rect class="d" x="812" y="64" width="16" height="48"/><rect class="d" x="812" y="144" width="16" height="48"/><rect class="d" x="812" y="224" width="16" height="48"/><rect class="d" x="812" y="304" width="16" height="48"/></g>
+<rect class="y" x="540" y="124" width="72" height="72" rx="8" transform="rotate(45 576 160)"/>
+</svg><h1>Make My Drive Fun</h1><p>Road trips planned from real data.</p></div></body></html>
